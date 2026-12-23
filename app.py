@@ -80,5 +80,12 @@ with gr.Blocks(title="AI YouTube Video Summarizer") as demo:
         lambda: ("", DEFAULT_PERSONALITY, PLACEHOLDER),
         outputs=[url, personality, summary],
     )
+import os
 
-demo.launch(share=True, css=CSS, theme=gr.themes.Soft(primary_hue="orange"))
+demo.launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 10000)),
+    share=False,
+    css=CSS,
+    theme=gr.themes.Soft(primary_hue="orange")
+)
