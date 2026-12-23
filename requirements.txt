@@ -1,1 +1,11 @@
-gradio
+# Web UI (app.py)
+gradio==6.34.0
+
+# Fetch YouTube transcripts (scraper.py)
+youtube-transcript-api==1.2.6
+
+# AI summaries (summarizer.py)
+openai==3.76.0
+
+# Load API keys from .env
+python-dotenv==1.2.4

@@ -1,2 +1,12 @@
 .env
 .env.*
+.venv
+
+# Transcripts saved by scraper.py
+*_transcript.txt
+
+# Python cache files
+__pycache__/
+
+# Gradio's working folder (share-link certificate, flagged data)
+.gradio/
